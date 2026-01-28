@@ -1,0 +1,133 @@
+{
+  "name": "static",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "node_modules/@babel/runtime": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/cache": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/hash": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/is-prop-valid": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/memoize": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/react": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/serialize": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/sheet": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/styled": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/unitless": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/use-insertion-effect-with-fallbacks": {
+      "extraneous": true
+    },
+    "node_modules/@emotion/utils": {
+      "extraneous": true
+    },
+    "node_modules/@mui/icons-material": {
+      "extraneous": true
+    },
+    "node_modules/@mui/material": {
+      "extraneous": true
+    },
+    "node_modules/@mui/private-theming": {
+      "extraneous": true
+    },
+    "node_modules/@mui/styled-engine": {
+      "extraneous": true
+    },
+    "node_modules/@mui/system": {
+      "extraneous": true
+    },
+    "node_modules/@mui/utils": {
+      "extraneous": true
+    },
+    "node_modules/@mui/x-date-pickers": {
+      "extraneous": true
+    },
+    "node_modules/@react-leaflet/core": {
+      "extraneous": true
+    },
+    "node_modules/@tanstack/query-core": {
+      "extraneous": true
+    },
+    "node_modules/@tanstack/react-query": {
+      "extraneous": true
+    },
+    "node_modules/clsx": {
+      "extraneous": true
+    },
+    "node_modules/cookie": {
+      "extraneous": true
+    },
+    "node_modules/dayjs": {
+      "extraneous": true
+    },
+    "node_modules/hoist-non-react-statics": {
+      "extraneous": true
+    },
+    "node_modules/hoist-non-react-statics/node_modules/react-is": {
+      "extraneous": true
+    },
+    "node_modules/js-cookie": {
+      "extraneous": true
+    },
+    "node_modules/leaflet": {
+      "extraneous": true
+    },
+    "node_modules/prop-types": {
+      "extraneous": true
+    },
+    "node_modules/react": {
+      "extraneous": true
+    },
+    "node_modules/react-dom": {
+      "extraneous": true
+    },
+    "node_modules/react-dom/node_modules/scheduler": {
+      "extraneous": true
+    },
+    "node_modules/react-leaflet": {
+      "extraneous": true
+    },
+    "node_modules/react-router": {
+      "extraneous": true
+    },
+    "node_modules/react-swipeable-views": {
+      "extraneous": true
+    },
+    "node_modules/react-swipeable-views-core": {
+      "extraneous": true
+    },
+    "node_modules/react-swipeable-views-core/node_modules/@babel/runtime": {
+      "extraneous": true
+    },
+    "node_modules/react-swipeable-views/node_modules/@babel/runtime": {
+      "extraneous": true
+    },
+    "node_modules/react-transition-group": {
+      "extraneous": true
+    },
+    "node_modules/stylis": {
+      "extraneous": true
+    },
+    "node_modules/warning": {
+      "extraneous": true
+    }
+  }
+}
